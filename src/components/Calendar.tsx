@@ -151,6 +151,7 @@ export function Calendar({ profil }: { profil: Profil }) {
       <p className="counter" aria-live="polite">
         <strong>{doors.openedCount}</strong> av 24 luker åpnet
         {doneCount > 0 && <small>{doneCount} gjort</small>}
+        {doors.status === 'offline' && <small className="sync-note">Ikke synket – lagres på denne enheten til nettet er tilbake</small>}
       </p>
 
       <AnimatePresence onExitComplete={() => returnFocus.current?.focus({ preventScroll: true })}>

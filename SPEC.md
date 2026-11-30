@@ -15,7 +15,7 @@ En liten nettside som er en treningsjulekalender med 24 luker, én for Andreas o
 
 **Ikke med:**
 
-- Innlogging, backend, database eller deling mellom enheter.
+- Innlogging. (En liten backend for synk mellom enheter ble lagt til senere, se «Lagring».)
 - Varsler/push.
 - Redigering av innhold i appen (innhold ligger i JSON-filer i koden).
 
@@ -25,7 +25,7 @@ En liten nettside som er en treningsjulekalender med 24 luker, én for Andreas o
 | --- | --- |
 | Sofie | 3. trimester gjennom hele desember. Øvelsene er valgt for det. |
 | Når kan en luke åpnes | Fra og med sin dato (norsk tid). Glemte luker kan tas igjen senere. Fremtidige luker er låst. |
-| Lagring | Per enhet i nettleseren (localStorage). Ingen synk mellom mobiler. |
+| Lagring | Synkes mellom enheter via `/api/state` (Vercel-funksjon + Upstash Redis), uten innlogging. localStorage er lokal cache, så appen virker offline. |
 | Utstyr | Kettlebells 8–12 kg og 16 kg. Ellers kroppsvekt, stol, vegg og sofa. |
 | Antall | Andreas: 30–100 totalt per luke. Sofie: 10–30, og alltid lavere enn Andreas samme dag. Kan deles opp i sett. |
 | Skulder (Andreas) | Ingen overhead-løft, snatch, dips, burpees, håndstående eller kipping. Swing kun til brysthøyde. Push-ups kun skrått mot benk/sofa. |

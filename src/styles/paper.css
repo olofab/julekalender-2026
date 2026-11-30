@@ -615,3 +615,8 @@
 .door--opened .leaf__front {
   box-shadow: inset -1px 0 0 rgba(43, 38, 34, 0.55);
 }
+
+.counter .sync-note {
+  margin-top: 4px;
+  font-style: italic;
+}
