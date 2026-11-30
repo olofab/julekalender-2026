@@ -150,6 +150,7 @@ export function Door({ luke, index, status, today, done, playing, reduced, onPre
 
       {/* 4. Rød sirkel: alltid rundt dagens luke, tegnes ved åpning av andre */}
       {(today || opened) && <HandCircle draw={full && !today} faded={!today} />}
+      {today && <Icon name="bow" className="today-bow" />}
 
       {/* 6. Litt magi */}
       {full && <Confetti />}

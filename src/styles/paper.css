@@ -72,7 +72,17 @@
   font-size: 15px;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: var(--red);
+}
+.subtitle::after {
+  content: '';
+  display: block;
+  width: 118px;
+  height: 2px;
+  margin: 7px auto 0;
+  border-radius: 2px;
+  background: var(--red);
+  transform: rotate(-1.2deg);
 }
 
 .reset-hint {
@@ -335,20 +345,20 @@
   top: 7%;
   left: 10%;
   font-family: var(--font-narrow);
-  font-weight: 700;
-  font-size: calc(var(--cell) * 0.36);
+  font-weight: 400;
+  font-size: calc(var(--cell) * 0.4);
   line-height: 0.9;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.045em;
   color: var(--ink);
 }
 .leaf__mon {
   position: absolute;
-  top: calc(7% + var(--cell) * 0.35);
-  left: 11%;
+  top: calc(7% + var(--cell) * 0.39);
+  left: 14%;
   font-family: var(--font-narrow);
-  font-weight: 500;
-  font-size: clamp(10px, calc(var(--cell) * 0.105), 15px);
-  letter-spacing: 0.12em;
+  font-weight: 400;
+  font-size: clamp(10px, calc(var(--cell) * 0.1), 15px);
+  letter-spacing: 0.02em;
   color: var(--ink);
 }
 .leaf__icon {
@@ -408,14 +418,33 @@
 .hand-circle path {
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.6;
+  stroke-width: 2.1;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 @media (min-width: 640px) {
   .hand-circle path {
-    stroke-width: 1.9;
+    stroke-width: 1.6;
   }
+}
+.hand-circle .hand-circle__second {
+  stroke-width: 1.1;
+  opacity: 0.75;
+}
+
+/* Sløyfe på sirkelen rundt dagens luke (som i referansebildet) */
+.today-bow {
+  position: absolute;
+  top: -20%;
+  left: 30%;
+  width: 40%;
+  height: auto;
+  aspect-ratio: 1;
+  z-index: 4;
+  color: var(--red);
+  transform: rotate(-8deg);
+  pointer-events: none;
+  background: transparent;
 }
 
 /* Tekstboble for låst luke */
