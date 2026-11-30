@@ -1,0 +1,339 @@
+[
+  {
+    "dag": 1,
+    "ovelse": "Kettlebell-swing",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Føttene litt bredere enn hofta, bell foran deg.",
+      "Skyv hofta bakover, så kraftig fram. Armene er bare tau.",
+      "Bellen stopper i brysthøyde, ikke over hodet."
+    ],
+    "ikon": "bow"
+  },
+  {
+    "dag": 2,
+    "ovelse": "Goblet squat",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "4 × 10",
+    "utstyr": "Kettlebell 12 kg",
+    "slikGjorDu": [
+      "Hold bellen tett inntil brystet med begge hender.",
+      "Sitt ned mellom hælene med rett rygg.",
+      "Albuene går innenfor knærne i bunnen.",
+      "Press opp gjennom hele foten."
+    ],
+    "ikon": "stocking"
+  },
+  {
+    "dag": 3,
+    "ovelse": "Dead bug",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per side",
+    "slikGjorDu": [
+      "Ligg på ryggen med armer rett opp og knær i 90°.",
+      "Strekk motsatt arm og bein sakte ut.",
+      "Korsryggen holdes i gulvet hele tiden."
+    ],
+    "lop": "20 min rolig løping",
+    "ikon": "candycane"
+  },
+  {
+    "dag": 4,
+    "ovelse": "Bakoverutfall",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "slikGjorDu": [
+      "Stå rett, ta et langt steg bakover.",
+      "Senk til bakre kne nesten treffer gulvet.",
+      "Press tilbake med fremre hæl."
+    ],
+    "ikon": "gift"
+  },
+  {
+    "dag": 5,
+    "ovelse": "Kettlebell-markløft",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Bellen står mellom føttene.",
+      "Skyv hofta bakover og grip med nøytral rygg.",
+      "Reis deg ved å skyve hofta fram, klem setet på toppen."
+    ],
+    "ikon": "angel"
+  },
+  {
+    "dag": 6,
+    "ovelse": "Hofteløft med kettlebell",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "4 × 15",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Ligg på ryggen med bøyde knær, bellen på hofta.",
+      "Løft hofta til kroppen er rett fra knær til skuldre.",
+      "Klem setet 1 sekund på toppen, senk rolig."
+    ],
+    "ikon": "cocoa"
+  },
+  {
+    "dag": 7,
+    "ovelse": "Bird dog",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per side",
+    "slikGjorDu": [
+      "Stå på alle fire, hender under skuldrene.",
+      "Strekk motsatt arm og bein rolig ut.",
+      "Hold hofta stille, ikke vipp."
+    ],
+    "lop": "Intervall: 6 × 1 min raskt / 1 min gange",
+    "ikon": "star"
+  },
+  {
+    "dag": 8,
+    "ovelse": "Kofferbæring",
+    "antall": 80,
+    "enhet": "skritt",
+    "oppdeling": "40 per hånd",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Bellen i én hånd langs siden, som en koffert.",
+      "Gå med rett overkropp, ikke len mot bellen.",
+      "Skulderen trukket ned og bak. Bytt hånd halvveis."
+    ],
+    "ikon": "tree"
+  },
+  {
+    "dag": 9,
+    "ovelse": "Enarms roing med støtte",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per arm",
+    "utstyr": "Kettlebell 12–16 kg",
+    "slikGjorDu": [
+      "Støtt én hånd og ett kne på stol eller benk.",
+      "Trekk bellen opp med albuen mot hofta.",
+      "Skulderen ned og bak, senk rolig."
+    ],
+    "ikon": "candle"
+  },
+  {
+    "dag": 10,
+    "ovelse": "Knebøyhopp",
+    "antall": 30,
+    "enhet": "reps",
+    "oppdeling": "3 × 10",
+    "slikGjorDu": [
+      "Gå ned i en kontrollert knebøy.",
+      "Hopp eksplosivt rett opp.",
+      "Land mykt på forfoten og gå rett ned i neste."
+    ],
+    "lop": "5 km rolig løping",
+    "ikon": "mitten"
+  },
+  {
+    "dag": 11,
+    "ovelse": "Step-ups på stol",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "utstyr": "Stol eller benk",
+    "slikGjorDu": [
+      "Sett hele foten på stolen.",
+      "Press deg opp gjennom hælen, ikke dytt fra med bakre fot.",
+      "Gå rolig ned igjen."
+    ],
+    "ikon": "bell"
+  },
+  {
+    "dag": 12,
+    "ovelse": "Russian twist",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per side",
+    "utstyr": "Kettlebell 8 kg",
+    "slikGjorDu": [
+      "Sitt med bøyde knær, len deg litt bakover.",
+      "Hold bellen nær kroppen.",
+      "Roter rolig fra side til side."
+    ],
+    "ikon": "gingerbread"
+  },
+  {
+    "dag": 13,
+    "ovelse": "Sumo-markløft",
+    "antall": 70,
+    "enhet": "reps",
+    "oppdeling": "7 × 10",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Bred stilling, tærne litt ut.",
+      "Grip bellen mellom føttene med rett rygg.",
+      "Reis deg med kraft fra hofta."
+    ],
+    "ikon": "santahat"
+  },
+  {
+    "dag": 14,
+    "ovelse": "Sideplanke med hofte-dipp",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per side",
+    "slikGjorDu": [
+      "Ligg på siden med albuen rett under skulderen.",
+      "Løft hofta til rett kropp, senk litt og løft igjen.",
+      "Hopp over hvis skulderen gjør vondt."
+    ],
+    "lop": "30 min rolig langtur",
+    "ikon": "pinecone"
+  },
+  {
+    "dag": 15,
+    "ovelse": "Goblet bakoverutfall",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "utstyr": "Kettlebell 12 kg",
+    "slikGjorDu": [
+      "Hold bellen tett inntil brystet.",
+      "Ta et langt steg bakover med rett overkropp.",
+      "Kontroll ned, press opp med fremre hæl."
+    ],
+    "ikon": "snowflake"
+  },
+  {
+    "dag": 16,
+    "ovelse": "Skrå push-ups mot sofa",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "4 × 10",
+    "utstyr": "Sofa eller benk",
+    "slikGjorDu": [
+      "Hendene på sofakanten, kroppen rett.",
+      "Albuene ca. 45° ut fra kroppen.",
+      "Stopp hvis det kjennes ubehagelig i skulderen."
+    ],
+    "ikon": "mistletoe"
+  },
+  {
+    "dag": 17,
+    "ovelse": "Kettlebell-swing",
+    "antall": 100,
+    "enhet": "reps",
+    "oppdeling": "10 × 10",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Samme teknikk som 1. desember.",
+      "Hofta gjør jobben, bellen til brysthøyde.",
+      "Kort pause mellom settene."
+    ],
+    "lop": "15 min rolig løping",
+    "ikon": "sleigh"
+  },
+  {
+    "dag": 18,
+    "ovelse": "Ettbeins markløft",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "utstyr": "Kettlebell 8 kg",
+    "slikGjorDu": [
+      "Stå på ett bein, bellen i motsatt hånd.",
+      "Vipp fram med rett rygg mens bakre bein går opp.",
+      "Hold hofta rett. Støtt mot vegg ved behov."
+    ],
+    "ikon": "lantern"
+  },
+  {
+    "dag": 19,
+    "ovelse": "Flutter kicks",
+    "antall": 80,
+    "enhet": "reps",
+    "oppdeling": "4 × 20",
+    "slikGjorDu": [
+      "Ligg på ryggen med hendene under setet.",
+      "Løft beina litt og spark små, raske spark.",
+      "Korsryggen holdes i gulvet."
+    ],
+    "ikon": "ornament"
+  },
+  {
+    "dag": 20,
+    "ovelse": "Goblet squat med pause",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Kettlebell 16 kg",
+    "slikGjorDu": [
+      "Som en vanlig goblet squat.",
+      "Hold 2 sekunder pause nederst.",
+      "Press opp med rett rygg."
+    ],
+    "lop": "8 × 30 sek bakkeløp, gå ned",
+    "ikon": "tag"
+  },
+  {
+    "dag": 21,
+    "ovelse": "Marsjerende hofteløft",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "slikGjorDu": [
+      "Ligg på ryggen og løft hofta opp.",
+      "Løft ett kne om gangen mot brystet.",
+      "Hofta holdes høyt og stille."
+    ],
+    "ikon": "church"
+  },
+  {
+    "dag": 22,
+    "ovelse": "Knebøy-pulser",
+    "antall": 100,
+    "enhet": "reps",
+    "oppdeling": "4 × 25",
+    "slikGjorDu": [
+      "Gå ned i knebøy.",
+      "Puls opp og ned i små bevegelser.",
+      "Hold deg i nedre halvdel hele settet."
+    ],
+    "lop": "5 km rolig løping",
+    "ikon": "skis"
+  },
+  {
+    "dag": 23,
+    "ovelse": "Sidelengs utfall",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per side",
+    "slikGjorDu": [
+      "Stå med bred stilling.",
+      "Sitt ned i det ene beinet, det andre holdes strakt.",
+      "Skyv tilbake til midten og bytt side."
+    ],
+    "ikon": "kettlebell"
+  },
+  {
+    "dag": 24,
+    "ovelse": "Julaftenkompleks",
+    "antall": 96,
+    "enhet": "reps",
+    "oppdeling": "24 swing + 24 goblet squat + 24 bakoverutfall + 24 dead bug",
+    "utstyr": "Kettlebell 12–16 kg",
+    "slikGjorDu": [
+      "24 kettlebell-swing til brysthøyde.",
+      "24 goblet squat.",
+      "24 bakoverutfall og 24 dead bug.",
+      "Rolig tempo. Kos deg, det er julaften!"
+    ],
+    "lop": "Valgfritt: 24 min julaftenløp",
+    "ikon": "starbow"
+  }
+]
