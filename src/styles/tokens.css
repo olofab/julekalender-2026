@@ -1,14 +1,15 @@
 :root {
-  --paper: #efe8dc;
-  --paper-dark: #e3dacb;
+  --paper: #f3f2ee;
+  --paper-dark: #ebe7e0;
   --ink: #2b2622;
-  --ink-soft: #8c847a;
+  --ink-soft: #9a948d;
   --red: #9b2a22;
   --red-light: #c7564b;
 
   /* Mørkere variant av ink-soft for liten tekst (kontrast > 4,5:1). */
   --ink-muted: #625b53;
 
+  --font-script: 'Homemade Apple', 'Caveat', cursive;
   --font-hand: 'Caveat', 'Bradley Hand', 'Segoe Print', cursive;
   --font-narrow: 'Archivo Narrow', 'Arial Narrow', 'Roboto Condensed', sans-serif;
   --font-body: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;

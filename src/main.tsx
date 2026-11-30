@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import '@fontsource/homemade-apple/latin-400.css'
 import '@fontsource/caveat/latin-500.css'
 import '@fontsource/caveat/latin-700.css'
 import '@fontsource/archivo/latin-400.css'
