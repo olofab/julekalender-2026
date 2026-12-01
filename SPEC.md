@@ -243,6 +243,47 @@ Kroppsvekt og kettlebell hjemme. Skulderskånsomt: ingen overhead, ingen dips, i
 
 Tallet er totalt antall. Del gjerne opp som foreslått.
 
+| Dag | Øvelse | Antall | Utstyr | Nøkkelpunkt | Løping (bonus) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Kettlebell-swing | 50 (5 × 10) | KB 16 kg | Hofta gjør jobben, bell til brysthøyde | – |
+| 2 | Goblet squat | 40 (4 × 10) | KB 12 kg | Albuer innenfor knærne, rett rygg | – |
+| 3 | Dead bug | 40 (20 per side) | – | Korsrygg i gulvet hele tiden | 20 min rolig |
+| 4 | Bakoverutfall | 60 (30 per bein) | – | Bakre kne nesten i gulvet | – |
+| 5 | Kettlebell-markløft | 50 (5 × 10) | KB 16 kg | Bell mellom føttene, nøytral rygg | – |
+| 6 | Hofteløft med KB på hofta | 60 (4 × 15) | KB 16 kg | Klem setet 1 sek på toppen | – |
+| 7 | Bird dog | 40 (20 per side) | – | Rolig, ikke vipp hofta | 6 × 1 min raskt / 1 min gange |
+| 8 | Kofferbæring (suitcase carry) | 80 skritt (40 per hånd) | KB 16 kg | Stå rett, ikke len mot bellen | – |
+| 9 | Enarms roing med støtte | 60 (30 per arm) | KB 12–16 kg | Albue mot hofta, skulder ned og bak | – |
+| 10 | Knebøyhopp | 30 (3 × 10) | – | Myke landinger | 5 km rolig |
+| 11 | Step-ups på stol/benk | 60 (30 per bein) | Stol | Hele foten på stolen, press gjennom hælen | – |
+| 12 | Russian twist | 60 (30 per side) | KB 8 kg | Rolig rotasjon, bell nær kroppen | – |
+| 13 | Sumo-markløft | 70 (7 × 10) | KB 16 kg | Bred stilling, tær litt ut | – |
+| 14 | Sideplanke med hofte-dipp | 40 (20 per side) | – | På albuen, albue rett under skulder. Hopp over ved skuldersmerte | 30 min rolig langtur |
+| 15 | Goblet bakoverutfall | 40 (20 per bein) | KB 12 kg | Overkropp rett, kontroll ned | – |
+| 16 | Skrå push-ups mot sofa/benk | 40 (4 × 10) | Sofa | Albuer ca. 45° fra kroppen, stopp ved ubehag | – |
+| 17 | Kettlebell-swing | 100 (10 × 10) | KB 16 kg | Kort pause mellom settene | 15 min rolig |
+| 18 | Ettbeins markløft | 40 (20 per bein) | KB 8 kg | Hofta rett, støtt mot vegg ved behov | – |
+| 19 | Flutter kicks | 80 (4 × 20) | – | Korsrygg i gulvet, små spark | – |
+| 20 | Goblet squat med pause i bunn | 50 (5 × 10) | KB 16 kg | 2 sek pause nederst | 8 × 30 sek bakkeløp, gå ned |
+| 21 | Marsjerende hofteløft | 60 (30 per bein) | – | Hofta høyt og stille | – |
+| 22 | Knebøy-pulser | 100 (4 × 25) | – | Hold deg i nedre halvdel | 5 km rolig |
+| 23 | Sidelengs utfall | 60 (30 per side) | – | Sitt ned i det ene beinet, andre strakt | – |
+| 24 | Julaftenkompleks: 24 swing + 24 goblet squat + 24 bakoverutfall + 24 dead bug | 96 | KB 12–16 kg | Rolig tempo, kos deg | Valgfritt: 24 min julaftenløp |
+
+## 9. Innhold: Sofie (3. trimester)
+
+Rolige, men litt tyngre øvelser for sen graviditet (kettlebell 8 kg på flere dager, tall i øvre del av 10–30): holdning, sete og hofter, bekkenbunn, pust og litt overkropp. Alle står, sitter, ligger på siden eller er på alle fire. Ingen ligger flatt på ryggen. Antallet er 10–30 per luke og alltid lavere enn Andreas samme dag.
+
+**Sikkerhetsregler (styrer valget av øvelser):**
+
+- Ingen øvelser liggende flatt på ryggen, ingen planker, sit-ups, crunches eller tunge vridninger.
+- Ingen hopp, ingen balanse uten støtte, ingen pustestopp under løft. Pust ut på anstrengelsen.
+- Prateregel: hun skal klare å snakke under øvelsen.
+- Alt kan deles i mindre sett, og det er alltid lov å hoppe over en dag.
+- Hvis jordmor eller lege har gitt egne råd, gjelder de foran kalenderen.
+
+**Stoppsignaler (vises nederst i alle Sofies detaljark):** blødning, fostervann som lekker, regelmessige smertefulle sammentrekninger, svimmelhet eller å føle seg nær å besvime, brystsmerter, hodepine, smerte eller hevelse i leggen, tung pust før start, eller mindre liv fra babyen. Stopp og kontakt jordmor/fødeavdeling.
+
 | Dag | Øvelse | Antall | Utstyr | Nøkkelpunkt |
 | --- | --- | --- | --- | --- |
 | 1 | Reise seg fra stol med kettlebell | 24 (3 × 8) | Stol + kettlebell 8 kg | Føttene i hoftebredde, len litt fram |
