@@ -53,6 +53,6 @@ describe('formatAntall', () => {
   it('formaterer', () => {
     expect(formatAntall(LUKER.andreas[0])).toBe('50 – 5 × 10')
     expect(formatAntall(LUKER.andreas[7])).toBe('80 skritt – 40 per hånd')
-    expect(formatAntall(LUKER.sofie[7])).toBe('10 pust')
+    expect(formatAntall(LUKER.sofie[7])).toBe('15 pust')
   })
 })

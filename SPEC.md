@@ -243,73 +243,32 @@ Kroppsvekt og kettlebell hjemme. Skulderskånsomt: ingen overhead, ingen dips, i
 
 Tallet er totalt antall. Del gjerne opp som foreslått.
 
-| Dag | Øvelse | Antall | Utstyr | Nøkkelpunkt | Løping (bonus) |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Kettlebell-swing | 50 (5 × 10) | KB 16 kg | Hofta gjør jobben, bell til brysthøyde | – |
-| 2 | Goblet squat | 40 (4 × 10) | KB 12 kg | Albuer innenfor knærne, rett rygg | – |
-| 3 | Dead bug | 40 (20 per side) | – | Korsrygg i gulvet hele tiden | 20 min rolig |
-| 4 | Bakoverutfall | 60 (30 per bein) | – | Bakre kne nesten i gulvet | – |
-| 5 | Kettlebell-markløft | 50 (5 × 10) | KB 16 kg | Bell mellom føttene, nøytral rygg | – |
-| 6 | Hofteløft med KB på hofta | 60 (4 × 15) | KB 16 kg | Klem setet 1 sek på toppen | – |
-| 7 | Bird dog | 40 (20 per side) | – | Rolig, ikke vipp hofta | 6 × 1 min raskt / 1 min gange |
-| 8 | Kofferbæring (suitcase carry) | 80 skritt (40 per hånd) | KB 16 kg | Stå rett, ikke len mot bellen | – |
-| 9 | Enarms roing med støtte | 60 (30 per arm) | KB 12–16 kg | Albue mot hofta, skulder ned og bak | – |
-| 10 | Knebøyhopp | 30 (3 × 10) | – | Myke landinger | 5 km rolig |
-| 11 | Step-ups på stol/benk | 60 (30 per bein) | Stol | Hele foten på stolen, press gjennom hælen | – |
-| 12 | Russian twist | 60 (30 per side) | KB 8 kg | Rolig rotasjon, bell nær kroppen | – |
-| 13 | Sumo-markløft | 70 (7 × 10) | KB 16 kg | Bred stilling, tær litt ut | – |
-| 14 | Sideplanke med hofte-dipp | 40 (20 per side) | – | På albuen, albue rett under skulder. Hopp over ved skuldersmerte | 30 min rolig langtur |
-| 15 | Goblet bakoverutfall | 40 (20 per bein) | KB 12 kg | Overkropp rett, kontroll ned | – |
-| 16 | Skrå push-ups mot sofa/benk | 40 (4 × 10) | Sofa | Albuer ca. 45° fra kroppen, stopp ved ubehag | – |
-| 17 | Kettlebell-swing | 100 (10 × 10) | KB 16 kg | Kort pause mellom settene | 15 min rolig |
-| 18 | Ettbeins markløft | 40 (20 per bein) | KB 8 kg | Hofta rett, støtt mot vegg ved behov | – |
-| 19 | Flutter kicks | 80 (4 × 20) | – | Korsrygg i gulvet, små spark | – |
-| 20 | Goblet squat med pause i bunn | 50 (5 × 10) | KB 16 kg | 2 sek pause nederst | 8 × 30 sek bakkeløp, gå ned |
-| 21 | Marsjerende hofteløft | 60 (30 per bein) | – | Hofta høyt og stille | – |
-| 22 | Knebøy-pulser | 100 (4 × 25) | – | Hold deg i nedre halvdel | 5 km rolig |
-| 23 | Sidelengs utfall | 60 (30 per side) | – | Sitt ned i det ene beinet, andre strakt | – |
-| 24 | Julaftenkompleks: 24 swing + 24 goblet squat + 24 bakoverutfall + 24 dead bug | 96 | KB 12–16 kg | Rolig tempo, kos deg | Valgfritt: 24 min julaftenløp |
-
-## 9. Innhold: Sofie (3. trimester)
-
-Rolige øvelser for sen graviditet: holdning, sete og hofter, bekkenbunn, pust og litt overkropp. Alle står, sitter, ligger på siden eller er på alle fire. Ingen ligger flatt på ryggen. Antallet er 10–30 per luke og alltid lavere enn Andreas samme dag.
-
-**Sikkerhetsregler (styrer valget av øvelser):**
-
-- Ingen øvelser liggende flatt på ryggen, ingen planker, sit-ups, crunches eller tunge vridninger.
-- Ingen hopp, ingen balanse uten støtte, ingen pustestopp under løft. Pust ut på anstrengelsen.
-- Prateregel: hun skal klare å snakke under øvelsen.
-- Alt kan deles i mindre sett, og det er alltid lov å hoppe over en dag.
-- Hvis jordmor eller lege har gitt egne råd, gjelder de foran kalenderen.
-
-**Stoppsignaler (vises nederst i alle Sofies detaljark):** blødning, fostervann som lekker, regelmessige smertefulle sammentrekninger, svimmelhet eller å føle seg nær å besvime, brystsmerter, hodepine, smerte eller hevelse i leggen, tung pust før start, eller mindre liv fra babyen. Stopp og kontakt jordmor/fødeavdeling.
-
 | Dag | Øvelse | Antall | Utstyr | Nøkkelpunkt |
 | --- | --- | --- | --- | --- |
-| 1 | Reise seg fra stol | 15 (3 × 5) | Stol | Føttene i hoftebredde, len litt fram |
-| 2 | Bekkenbunnsknip | 20 (2 × 10) | – | Hold 3 sek, slipp helt mellom hver |
-| 3 | Musling, sideliggende | 20 (10 per side) | Pute mellom knærne | Hælene samlet, åpne kneet rolig |
-| 4 | Push-ups mot vegg | 15 (3 × 5) | Vegg | Rett kropp, stå en armlengde unna |
-| 5 | Katt–ku på alle fire | 10 | Matte | Følg pusten, ikke press magen ned |
-| 6 | Tåhev med støtte | 20 (2 × 10) | Stol/benk | Langsomt ned |
-| 7 | Bird dog, enkel versjon | 10 (5 per side) | Matte | Bare bein eller bare arm hvis det er nok |
-| 8 | Dyp pust med bekkenbunn | 10 pust | – | Inn: slipp bekkenbunnen. Ut: løft lett |
-| 9 | Støttet knebøy | 15 (3 × 5) | Stol foran deg | Hold i stolryggen, sitt ned bak |
-| 10 | Sideliggende beinløft | 20 (10 per side) | Pute | Overbeinet rett opp, ikke fram |
+| 1 | Reise seg fra stol med kettlebell | 24 (3 × 8) | Stol + kettlebell 8 kg | Føttene i hoftebredde, len litt fram |
+| 2 | Bekkenbunnsknip | 30 (3 × 10) | – | Hold 3 sek, slipp helt mellom hver |
+| 3 | Musling, sideliggende | 30 (15 per side) | Pute mellom knærne | Hælene samlet, åpne kneet rolig |
+| 4 | Push-ups mot kjøkkenbenk | 24 (3 × 8) | Kjøkkenbenk eller bord | Rett kropp, stå en armlengde unna |
+| 5 | Katt–ku på alle fire | 16 | Matte | Følg pusten, ikke press magen ned |
+| 6 | Tåhev med støtte | 30 (3 × 10) | Stol + kettlebell 8 kg | Langsomt ned |
+| 7 | Bird dog, enkel versjon | 20 (10 per side) | Matte | Bare bein eller bare arm hvis det er nok |
+| 8 | Dyp pust med bekkenbunn | 15 pust | – | Inn: slipp bekkenbunnen. Ut: løft lett |
+| 9 | Goblet knebøy til stol | 24 (3 × 8) | Stol bak deg + kettlebell 8 kg | Hold i stolryggen, sitt ned bak |
+| 10 | Sideliggende beinløft | 24 (12 per side) | Pute | Overbeinet rett opp, ikke fram |
 | 11 | Stående kneløft-marsj | 30 (15 per bein) | Stol ved siden | Rolig og rytmisk, hold lett i stolen |
-| 12 | Enarms roing med støtte | 16 (8 per arm) | KB 8 kg + stol | Hånd og kne på stol, albue mot hofta |
-| 13 | Bekkenvipp mot vegg | 20 | Vegg | Rygg mot vegg, vipp korsryggen inn mot veggen |
-| 14 | Stående sidebeinløft | 16 (8 per side) | Stol | Hold i stolen, overkroppen rolig |
-| 15 | Hofteløft med ryggen mot sofa | 15 (3 × 5) | Sofa | Skulderblad mot sofakanten, ikke flatt på gulvet |
-| 16 | Skulderblad-klem | 20 | – | Sitt rett, klem skuldrene bak og ned |
-| 17 | Bekkensirkler | 20 (10 hver vei) | Gjerne ball | Stå eller sitt, store rolige sirkler |
-| 18 | Støttet splittknebøy | 12 (6 per bein) | Stol | Kort bevegelse, hold i stolen |
-| 19 | Rotasjon på alle fire | 10 (5 per side) | Matte | Liten rotasjon i brystryggen, ikke i magen |
+| 12 | Enarms roing med støtte | 24 (12 per arm) | Kettlebell 8–12 kg + stol | Hånd og kne på stol, albue mot hofta |
+| 13 | Bekkenvipp mot vegg | 30 | Vegg | Rygg mot vegg, vipp korsryggen inn mot veggen |
+| 14 | Stående sidebeinløft | 24 (12 per side) | Stol | Hold i stolen, overkroppen rolig |
+| 15 | Hofteløft med ryggen mot sofa | 24 (3 × 8) | Sofa + kettlebell 8 kg | Skulderblad mot sofakanten, ikke flatt på gulvet |
+| 16 | Skulderblad-klem | 30 | – | Sitt rett, klem skuldrene bak og ned |
+| 17 | Bekkensirkler | 30 (15 hver vei) | Gjerne ball | Stå eller sitt, store rolige sirkler |
+| 18 | Støttet splittknebøy | 20 (10 per bein) | Stol | Kort bevegelse, hold i stolen |
+| 19 | Rotasjon på alle fire | 16 (8 per side) | Matte | Liten rotasjon i brystryggen, ikke i magen |
 | 20 | Raske bekkenbunnsknip | 30 (3 × 10) | – | Raskt knip, helt slipp |
-| 21 | Sumoknebøy med støtte | 15 (3 × 5) | Stol, KB 8 kg valgfritt | Brede føtter, knærne over tærne |
-| 22 | Armsirkler | 20 (10 hver vei) | – | Små til store sirkler, skuldrene nede |
-| 23 | Støttet dyp knebøy, hold | 10 pust | Stol/dørkarm | Hofteåpner. Hopp over hvis jordmor har frarådet dyp knebøy |
-| 24 | Julaftenrunde: 8 reis-deg-fra-stol + 8 musling (4 per side) + 8 bekkenbunnsknip | 24 | Stol | Rolig, og gjerne en kort tur ut etterpå |
+| 21 | Sumoknebøy med støtte | 24 (3 × 8) | Stol + kettlebell 8 kg | Brede føtter, knærne over tærne |
+| 22 | Armsirkler | 30 (15 hver vei) | To vannflasker | Små til store sirkler, skuldrene nede |
+| 23 | Støttet dyp knebøy, hold | 15 pust | Stol eller dørkarm | Hofteåpner. Hopp over hvis jordmor har frarådet dyp knebøy |
+| 24 | Julaftenrunde | 30 (10 reis-deg-fra-stol + 10 musling + 10 bekkenbunnsknip) | Stol | Rolig, og gjerne en kort tur ut etterpå |
 
 ## 10. Akseptansekriterier og testing
 

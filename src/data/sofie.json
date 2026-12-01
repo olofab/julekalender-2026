@@ -1,13 +1,13 @@
 [
   {
     "dag": 1,
-    "ovelse": "Reise seg fra stol",
-    "antall": 15,
+    "ovelse": "Reise seg fra stol med kettlebell",
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "3 × 5",
-    "utstyr": "Stol",
+    "oppdeling": "3 × 8",
+    "utstyr": "Stol + kettlebell 8 kg",
     "slikGjorDu": [
-      "Sitt fremst på stolen, føttene i hoftebredde.",
+      "Hold bellen tett inntil brystet, føttene i hoftebredde.",
       "Len deg litt fram og reis deg rolig.",
       "Pust ut når du reiser deg, sett deg kontrollert ned."
     ],
@@ -16,12 +16,12 @@
   {
     "dag": 2,
     "ovelse": "Bekkenbunnsknip",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "2 × 10",
+    "oppdeling": "3 × 10",
     "slikGjorDu": [
       "Sitt eller ligg på siden, slapp av i magen.",
-      "Knip og løft bekkenbunnen, hold i 3 sekunder.",
+      "Knip og løft bekkenbunnen, hold i 5 sekunder.",
       "Slipp helt mellom hvert knip."
     ],
     "ikon": "stocking"
@@ -29,35 +29,35 @@
   {
     "dag": 3,
     "ovelse": "Musling, sideliggende",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "10 per side",
+    "oppdeling": "15 per side",
     "utstyr": "Pute mellom knærne",
     "slikGjorDu": [
       "Ligg på siden med bøyde knær og pute under hodet.",
       "Hold hælene samlet og åpne øverste kne rolig.",
-      "Senk sakte. Bytt side."
+      "Hold 2 sekunder på toppen, senk sakte. Bytt side."
     ],
     "ikon": "candycane"
   },
   {
     "dag": 4,
-    "ovelse": "Push-ups mot vegg",
-    "antall": 15,
+    "ovelse": "Push-ups mot kjøkkenbenk",
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "3 × 5",
-    "utstyr": "Vegg",
+    "oppdeling": "3 × 8",
+    "utstyr": "Kjøkkenbenk eller bord",
     "slikGjorDu": [
-      "Stå en armlengde fra veggen, hendene i skulderhøyde.",
-      "Bøy armene og før brystet mot veggen med rett kropp.",
-      "Pust ut når du presser deg tilbake."
+      "Hendene på benkekanten, kroppen rett fra hode til hæl.",
+      "Bøy armene og før brystet mot benken.",
+      "Pust ut når du presser deg opp. For tungt? Bruk veggen."
     ],
     "ikon": "gift"
   },
   {
     "dag": 5,
     "ovelse": "Katt–ku på alle fire",
-    "antall": 10,
+    "antall": 16,
     "enhet": "reps",
     "utstyr": "Matte",
     "slikGjorDu": [
@@ -70,27 +70,27 @@
   {
     "dag": 6,
     "ovelse": "Tåhev med støtte",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "2 × 10",
-    "utstyr": "Stol eller benk",
+    "oppdeling": "3 × 10",
+    "utstyr": "Stol + kettlebell 8 kg",
     "slikGjorDu": [
-      "Hold lett i stolryggen.",
+      "Hold i stolryggen med én hånd, bellen i den andre.",
       "Gå opp på tærne.",
-      "Senk langsomt ned."
+      "Senk langsomt ned. Bytt hånd mellom settene."
     ],
     "ikon": "cocoa"
   },
   {
     "dag": 7,
     "ovelse": "Bird dog, enkel versjon",
-    "antall": 10,
+    "antall": 20,
     "enhet": "reps",
-    "oppdeling": "5 per side",
+    "oppdeling": "10 per side",
     "utstyr": "Matte",
     "slikGjorDu": [
       "Stå på alle fire.",
-      "Strekk ut ett bein, eller én arm, rolig.",
+      "Strekk ut motsatt arm og bein samtidig, rolig.",
       "Bare bein eller bare arm er helt greit hvis det er nok."
     ],
     "ikon": "star"
@@ -98,7 +98,7 @@
   {
     "dag": 8,
     "ovelse": "Dyp pust med bekkenbunn",
-    "antall": 10,
+    "antall": 15,
     "enhet": "pust",
     "slikGjorDu": [
       "Sitt godt med rett rygg.",
@@ -109,14 +109,14 @@
   },
   {
     "dag": 9,
-    "ovelse": "Støttet knebøy",
-    "antall": 15,
+    "ovelse": "Goblet knebøy til stol",
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "3 × 5",
-    "utstyr": "Stol foran deg",
+    "oppdeling": "3 × 8",
+    "utstyr": "Stol bak deg + kettlebell 8 kg",
     "slikGjorDu": [
-      "Hold i stolryggen foran deg.",
-      "Sitt ned bak som om du skal sette deg.",
+      "Hold bellen inntil brystet, stolen rett bak deg.",
+      "Sitt ned til du så vidt kjenner stolen.",
       "Pust ut når du reiser deg."
     ],
     "ikon": "candle"
@@ -124,9 +124,9 @@
   {
     "dag": 10,
     "ovelse": "Sideliggende beinløft",
-    "antall": 20,
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "10 per side",
+    "oppdeling": "12 per side",
     "utstyr": "Pute",
     "slikGjorDu": [
       "Ligg på siden med pute under hodet og magen.",
@@ -144,18 +144,18 @@
     "utstyr": "Stol ved siden",
     "slikGjorDu": [
       "Stå med en hånd lett på stolen.",
-      "Løft knærne vekselvis i rolig rytme.",
-      "Du skal klare å prate hele tiden."
+      "Løft knærne vekselvis, litt høyere og raskere enn vanlig.",
+      "Du skal fortsatt klare å prate hele tiden."
     ],
     "ikon": "bell"
   },
   {
     "dag": 12,
     "ovelse": "Enarms roing med støtte",
-    "antall": 16,
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "8 per arm",
-    "utstyr": "Kettlebell 8 kg + stol",
+    "oppdeling": "12 per arm",
+    "utstyr": "Kettlebell 8–12 kg + stol",
     "slikGjorDu": [
       "Hånd og kne på stolen, rett rygg.",
       "Trekk bellen opp med albuen mot hofta.",
@@ -166,7 +166,7 @@
   {
     "dag": 13,
     "ovelse": "Bekkenvipp mot vegg",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
     "utstyr": "Vegg",
     "slikGjorDu": [
@@ -179,9 +179,9 @@
   {
     "dag": 14,
     "ovelse": "Stående sidebeinløft",
-    "antall": 16,
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "8 per side",
+    "oppdeling": "12 per side",
     "utstyr": "Stol",
     "slikGjorDu": [
       "Hold i stolen.",
@@ -193,12 +193,12 @@
   {
     "dag": 15,
     "ovelse": "Hofteløft med ryggen mot sofa",
-    "antall": 15,
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "3 × 5",
-    "utstyr": "Sofa",
+    "oppdeling": "3 × 8",
+    "utstyr": "Sofa + kettlebell 8 kg",
     "slikGjorDu": [
-      "Sitt på gulvet med skulderbladene mot sofakanten.",
+      "Sitt på gulvet med skulderbladene mot sofakanten, bellen på hofta.",
       "Løft hofta mens du puster ut.",
       "Senk rolig. Ikke ligg flatt på gulvet."
     ],
@@ -207,7 +207,7 @@
   {
     "dag": 16,
     "ovelse": "Skulderblad-klem",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
     "slikGjorDu": [
       "Sitt rett på en stol.",
@@ -219,9 +219,9 @@
   {
     "dag": 17,
     "ovelse": "Bekkensirkler",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "10 hver vei",
+    "oppdeling": "15 hver vei",
     "utstyr": "Gjerne ball",
     "slikGjorDu": [
       "Stå eller sitt på ballen.",
@@ -233,9 +233,9 @@
   {
     "dag": 18,
     "ovelse": "Støttet splittknebøy",
-    "antall": 12,
+    "antall": 20,
     "enhet": "reps",
-    "oppdeling": "6 per bein",
+    "oppdeling": "10 per bein",
     "utstyr": "Stol",
     "slikGjorDu": [
       "Stå med ett bein foran og ett bak, hold i stolen.",
@@ -247,9 +247,9 @@
   {
     "dag": 19,
     "ovelse": "Rotasjon på alle fire",
-    "antall": 10,
+    "antall": 16,
     "enhet": "reps",
-    "oppdeling": "5 per side",
+    "oppdeling": "8 per side",
     "utstyr": "Matte",
     "slikGjorDu": [
       "Stå på alle fire, én hånd bak hodet.",
@@ -274,10 +274,10 @@
   {
     "dag": 21,
     "ovelse": "Sumoknebøy med støtte",
-    "antall": 15,
+    "antall": 24,
     "enhet": "reps",
-    "oppdeling": "3 × 5",
-    "utstyr": "Stol, kettlebell 8 kg valgfritt",
+    "oppdeling": "3 × 8",
+    "utstyr": "Stol + kettlebell 8 kg",
     "slikGjorDu": [
       "Brede føtter, tærne litt ut, hold i stolen.",
       "Sitt ned med knærne over tærne.",
@@ -288,11 +288,12 @@
   {
     "dag": 22,
     "ovelse": "Armsirkler",
-    "antall": 20,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "10 hver vei",
+    "oppdeling": "15 hver vei",
+    "utstyr": "To vannflasker",
     "slikGjorDu": [
-      "Stå eller sitt med armene ut til siden.",
+      "Stå eller sitt med en vannflaske i hver hånd, armene ut til siden.",
       "Start med små sirkler og gjør dem større.",
       "Hold skuldrene nede."
     ],
@@ -301,27 +302,27 @@
   {
     "dag": 23,
     "ovelse": "Støttet dyp knebøy, hold",
-    "antall": 10,
+    "antall": 15,
     "enhet": "pust",
     "utstyr": "Stol eller dørkarm",
     "slikGjorDu": [
       "Hold i stolen eller dørkarmen.",
       "Senk deg ned i en dyp knebøy så langt det er behagelig.",
-      "Bli der i 10 rolige pust. Hopp over hvis jordmor har frarådet dyp knebøy."
+      "Bli der i 15 rolige pust. Hopp over hvis jordmor har frarådet dyp knebøy."
     ],
     "ikon": "kettlebell"
   },
   {
     "dag": 24,
     "ovelse": "Julaftenrunde",
-    "antall": 24,
+    "antall": 30,
     "enhet": "reps",
-    "oppdeling": "8 reis-deg-fra-stol + 8 musling + 8 bekkenbunnsknip",
+    "oppdeling": "10 reis-deg-fra-stol + 10 musling + 10 bekkenbunnsknip",
     "utstyr": "Stol",
     "slikGjorDu": [
-      "8 reis-deg-fra-stol.",
-      "8 musling (4 per side).",
-      "8 bekkenbunnsknip.",
+      "10 reis-deg-fra-stol.",
+      "10 musling (5 per side).",
+      "10 bekkenbunnsknip.",
       "Rolig, og gjerne en kort tur ut etterpå."
     ],
     "ikon": "starbow"
