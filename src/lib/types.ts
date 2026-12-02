@@ -12,13 +12,14 @@ export type Luke = {
   ikon: string
 }
 
-export type Profil = 'andreas' | 'sofie'
+export type Profil = 'andreas' | 'sofie' | 'julie'
 
 export const PROFILER: Record<Profil, { navn: string; min: number; max: number }> = {
   andreas: { navn: 'Andreas', min: 30, max: 100 },
   sofie: { navn: 'Sofie', min: 10, max: 30 },
+  julie: { navn: 'Julie', min: 30, max: 100 },
 }
 
 export function isProfil(v: unknown): v is Profil {
-  return v === 'andreas' || v === 'sofie'
+  return v === 'andreas' || v === 'sofie' || v === 'julie'
 }

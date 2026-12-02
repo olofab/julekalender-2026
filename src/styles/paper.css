@@ -543,11 +543,12 @@
   display: grid;
   gap: 22px;
   width: 100%;
-  max-width: 640px;
+  max-width: 460px;
 }
-@media (min-width: 600px) {
+@media (min-width: 900px) {
   .picker__cards {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1000px;
   }
 }
 .profile-card {
@@ -570,6 +571,9 @@
 }
 .profile-card:nth-child(2) {
   transform: rotate(1.2deg);
+}
+.profile-card:nth-child(3) {
+  transform: rotate(-0.6deg);
 }
 .profile-card:hover,
 .profile-card:focus-visible {

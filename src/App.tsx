@@ -11,6 +11,7 @@ export default function App() {
           <Route path="/" element={<ProfilePicker />} />
           <Route path="/andreas" element={<Calendar key="andreas" profil="andreas" />} />
           <Route path="/sofie" element={<Calendar key="sofie" profil="sofie" />} />
+          <Route path="/julie" element={<Calendar key="julie" profil="julie" />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </MotionConfig>

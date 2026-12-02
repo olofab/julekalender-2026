@@ -3,7 +3,7 @@ import { LUKER, formatAntall } from './data'
 import { PROFILER, type Profil } from './types'
 import { ICON_KEYS } from '../components/icons/keys'
 
-const profiler: Profil[] = ['andreas', 'sofie']
+const profiler: Profil[] = ['andreas', 'sofie', 'julie']
 
 describe.each(profiler)('datafil: %s', (p) => {
   const luker = LUKER[p]
@@ -39,13 +39,21 @@ describe('på tvers av profiler', () => {
     }
   })
 
-  it('samme ikon per dag for begge', () => {
+  it('samme ikon per dag for alle', () => {
     expect(LUKER.sofie.map((l) => l.ikon)).toEqual(LUKER.andreas.map((l) => l.ikon))
+    expect(LUKER.julie.map((l) => l.ikon)).toEqual(LUKER.andreas.map((l) => l.ikon))
   })
 
-  it('bare Andreas har løping', () => {
+  it('løping: ingen for Sofie, mest for Julie', () => {
     expect(LUKER.sofie.some((l) => l.lop)).toBe(false)
     expect(LUKER.andreas.filter((l) => l.lop)).toHaveLength(8)
+    expect(LUKER.julie.filter((l) => l.lop).length).toBeGreaterThan(8)
+  })
+
+  it('Julie bruker ikke kettlebell', () => {
+    for (const l of LUKER.julie) {
+      expect(`${l.ovelse} ${l.utstyr ?? ''} ${l.slikGjorDu.join(' ')}`.toLowerCase(), `dag ${l.dag}`).not.toContain('kettlebell')
+    }
   })
 })
 

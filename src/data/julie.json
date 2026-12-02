@@ -1,0 +1,346 @@
+[
+  {
+    "dag": 1,
+    "ovelse": "Hip thrust med stang",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Stang på benk, pute på hofta",
+    "slikGjorDu": [
+      "Skulderbladene mot benken, føttene i hoftebredde.",
+      "Press hofta opp til kroppen er rett fra knær til skuldre.",
+      "Klem setet hardt på toppen i et sekund.",
+      "Haka inn, blikket følger kroppen."
+    ],
+    "ikon": "bow"
+  },
+  {
+    "dag": 2,
+    "ovelse": "Goblet knebøy med manual",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "4 × 10",
+    "utstyr": "Manual 10–14 kg",
+    "slikGjorDu": [
+      "Hold manualen tett inntil brystet.",
+      "Sitt ned mellom hælene med rett rygg.",
+      "Knærne peker samme vei som tærne.",
+      "Press opp gjennom hele foten."
+    ],
+    "lop": "25 min rask gåtur, gjerne i motbakke",
+    "ikon": "stocking"
+  },
+  {
+    "dag": 3,
+    "ovelse": "Glute bridge med strikk",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "4 × 15",
+    "utstyr": "Minibånd over knærne",
+    "slikGjorDu": [
+      "Ligg på ryggen, føttene nær setet.",
+      "Press knærne ut mot strikken hele veien.",
+      "Løft hofta og klem setet på toppen."
+    ],
+    "ikon": "candycane"
+  },
+  {
+    "dag": 4,
+    "ovelse": "Bakoverutfall med manualer",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "utstyr": "Manualer 6–10 kg",
+    "slikGjorDu": [
+      "Stå rett med en manual i hver hånd.",
+      "Ta et langt steg bakover og senk bakre kne mot gulvet.",
+      "Press tilbake med fremre hæl."
+    ],
+    "lop": "20 min rolig løping",
+    "ikon": "gift"
+  },
+  {
+    "dag": 5,
+    "ovelse": "Rumensk markløft",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Stang eller manualer",
+    "slikGjorDu": [
+      "Lett bøy i knærne, stanga tett langs beina.",
+      "Skyv hofta bakover til du kjenner strekk bak i lårene.",
+      "Rett rygg hele veien, reis deg ved å skyve hofta fram."
+    ],
+    "ikon": "angel"
+  },
+  {
+    "dag": 6,
+    "ovelse": "Beinpress",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "4 × 15",
+    "utstyr": "Beinpressmaskin",
+    "slikGjorDu": [
+      "Føttene i hoftebredde midt på platen.",
+      "Senk til knærne er i ca. 90°.",
+      "Press ut uten å låse knærne helt."
+    ],
+    "lop": "Intervall: 6 × 1 min raskt / 1 min gange",
+    "ikon": "cocoa"
+  },
+  {
+    "dag": 7,
+    "ovelse": "Kabel-kickback",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "utstyr": "Kabel med ankelstropp",
+    "slikGjorDu": [
+      "Stå lent litt fram med hendene på apparatet.",
+      "Spark beinet rett bakover med setet, ikke korsryggen.",
+      "Kontroller beinet tilbake."
+    ],
+    "ikon": "star"
+  },
+  {
+    "dag": 8,
+    "ovelse": "Bulgarsk utfall",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "utstyr": "Benk, evt. manualer",
+    "slikGjorDu": [
+      "Bakre fot på benken, fremre fot godt foran.",
+      "Senk rett ned til fremre lår er nesten vannrett.",
+      "Press opp gjennom fremre hæl."
+    ],
+    "ikon": "tree"
+  },
+  {
+    "dag": 9,
+    "ovelse": "Abduktormaskin",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "4 × 15",
+    "utstyr": "Abduktormaskin",
+    "slikGjorDu": [
+      "Sitt godt bak i setet, len deg litt fram for mer sete.",
+      "Press knærne ut med kontroll.",
+      "Hold et sekund ute, slipp sakte inn."
+    ],
+    "lop": "30 min gåtur på tredemølle med stigning",
+    "ikon": "candle"
+  },
+  {
+    "dag": 10,
+    "ovelse": "Step-ups på benk",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "utstyr": "Benk, evt. manualer",
+    "slikGjorDu": [
+      "Hele foten opp på benken.",
+      "Press deg opp med beinet på benken, ikke sprett fra gulvet.",
+      "Gå kontrollert ned igjen."
+    ],
+    "ikon": "mitten"
+  },
+  {
+    "dag": 11,
+    "ovelse": "Sumo-knebøy med manual",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "4 × 15",
+    "utstyr": "Manual 12–16 kg",
+    "slikGjorDu": [
+      "Bred fotstilling, tærne litt ut.",
+      "Manualen henger mellom beina.",
+      "Sitt rett ned og press knærne ut."
+    ],
+    "lop": "5 km rolig løping",
+    "ikon": "bell"
+  },
+  {
+    "dag": 12,
+    "ovelse": "Dead bug",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per side",
+    "slikGjorDu": [
+      "Ligg på ryggen med armer rett opp og knær i 90°.",
+      "Strekk motsatt arm og bein sakte ut.",
+      "Korsryggen holdes i gulvet hele tiden."
+    ],
+    "ikon": "gingerbread"
+  },
+  {
+    "dag": 13,
+    "ovelse": "Gående utfall",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "utstyr": "Manualer 6–10 kg",
+    "slikGjorDu": [
+      "Ta lange steg framover.",
+      "Bakre kne nesten ned i gulvet.",
+      "Press deg videre med fremre hæl, overkroppen rett."
+    ],
+    "lop": "Intervall: 8 × 30 sek raskt / 1 min rolig",
+    "ikon": "santahat"
+  },
+  {
+    "dag": 14,
+    "ovelse": "Ettbeins hofteløft",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per bein",
+    "slikGjorDu": [
+      "Skulderbladene mot benk eller gulv, ett bein i lufta.",
+      "Press hofta opp med hælen i gulvet.",
+      "Hold hofta rett, ikke la den synke på en side."
+    ],
+    "ikon": "pinecone"
+  },
+  {
+    "dag": 15,
+    "ovelse": "Hip thrust med stang",
+    "antall": 70,
+    "enhet": "reps",
+    "oppdeling": "7 × 10",
+    "utstyr": "Stang på benk",
+    "slikGjorDu": [
+      "Litt tyngre enn dag 1.",
+      "Press hofta opp og klem setet på toppen.",
+      "Senk kontrollert, ikke legg stanga ned mellom reps."
+    ],
+    "lop": "35 min langtur i rolig tempo",
+    "ikon": "snowflake"
+  },
+  {
+    "dag": 16,
+    "ovelse": "Hamstring curl",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Liggende eller sittende curl-maskin",
+    "slikGjorDu": [
+      "Juster så kneet ligger på linje med aksen.",
+      "Bøy beina rolig mot setet.",
+      "Slipp tilbake på tre sekunder."
+    ],
+    "ikon": "mistletoe"
+  },
+  {
+    "dag": 17,
+    "ovelse": "Kneløft i benken",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "4 × 10",
+    "utstyr": "Kapteinsstol eller benk",
+    "slikGjorDu": [
+      "Støtt deg stødig, ryggen mot puta.",
+      "Løft knærne mot brystet.",
+      "Senk sakte, ikke sving."
+    ],
+    "lop": "20 min rolig løping",
+    "ikon": "sleigh"
+  },
+  {
+    "dag": 18,
+    "ovelse": "Sideliggende beinløft",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per bein",
+    "utstyr": "Minibånd (valgfritt)",
+    "slikGjorDu": [
+      "Ligg på siden med hofta stablet.",
+      "Løft øverste bein litt bakover og opp.",
+      "Hælen leder, tåa peker framover."
+    ],
+    "ikon": "lantern"
+  },
+  {
+    "dag": 19,
+    "ovelse": "Kabel pull-through",
+    "antall": 50,
+    "enhet": "reps",
+    "oppdeling": "5 × 10",
+    "utstyr": "Kabel med tau",
+    "slikGjorDu": [
+      "Stå med ryggen mot kabelen, tauet mellom beina.",
+      "Skyv hofta bakover, så kraftig fram.",
+      "Klem setet på toppen, armene er bare tau."
+    ],
+    "lop": "8 × 30 sek bakkeløp, gå ned",
+    "ikon": "ornament"
+  },
+  {
+    "dag": 20,
+    "ovelse": "Frog pumps",
+    "antall": 80,
+    "enhet": "reps",
+    "oppdeling": "4 × 20",
+    "slikGjorDu": [
+      "Ligg på ryggen med fotsålene mot hverandre, knærne ut.",
+      "Press hofta opp med kort, rask bevegelse.",
+      "Klem setet hardt på toppen av hver rep."
+    ],
+    "ikon": "tag"
+  },
+  {
+    "dag": 21,
+    "ovelse": "Cossack squat",
+    "antall": 40,
+    "enhet": "reps",
+    "oppdeling": "20 per side",
+    "slikGjorDu": [
+      "Bred fotstilling.",
+      "Sitt ned mot den ene siden, det andre beinet strakt.",
+      "Hold hælen i gulvet og bytt side."
+    ],
+    "lop": "45 min tur i skog eller marka",
+    "ikon": "church"
+  },
+  {
+    "dag": 22,
+    "ovelse": "Knebøy-pulser",
+    "antall": 100,
+    "enhet": "reps",
+    "oppdeling": "4 × 25",
+    "slikGjorDu": [
+      "Sitt ned i knebøy.",
+      "Puls opp og ned noen centimeter.",
+      "Hold setet lavt hele settet."
+    ],
+    "ikon": "skis"
+  },
+  {
+    "dag": 23,
+    "ovelse": "Sidelengs utfall",
+    "antall": 60,
+    "enhet": "reps",
+    "oppdeling": "30 per side",
+    "slikGjorDu": [
+      "Bred fotstilling.",
+      "Sitt ned mot den ene siden, det andre beinet strakt.",
+      "Press tilbake til midten."
+    ],
+    "lop": "5 km rolig løping",
+    "ikon": "kettlebell"
+  },
+  {
+    "dag": 24,
+    "ovelse": "Julaftenkompleks",
+    "antall": 96,
+    "enhet": "reps",
+    "oppdeling": "24 hip thrust + 24 goblet knebøy + 24 bakoverutfall + 24 glute bridge",
+    "utstyr": "Stang og manual",
+    "slikGjorDu": [
+      "Gjør runden i rekkefølge.",
+      "Pause når du trenger det.",
+      "God jul!"
+    ],
+    "lop": "Valgfritt: 24 min julaftenløp eller tur",
+    "ikon": "starbow"
+  }
+]

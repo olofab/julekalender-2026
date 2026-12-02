@@ -131,11 +131,11 @@ export function DoorDetail({ luke, profil, done, wide, reduced, onToggleDone, on
               ))}
             </ul>
 
-            {profil === 'andreas' && luke.lop && (
+            {luke.lop && (
               <div className="run-box">
                 <RunIcon />
                 <div>
-                  <span className="run-box__title">Bonus: løping</span>
+                  <span className="run-box__title">{/tur|gå/i.test(luke.lop) ? 'Bonus: tur' : 'Bonus: løping'}</span>
                   {luke.lop}
                 </div>
               </div>

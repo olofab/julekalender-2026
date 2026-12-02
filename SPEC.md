@@ -83,7 +83,7 @@ vercel.json
 
 ### 4.1 Velg kalender
 
-- Forsiden viser to store kort: «Andreas» og «Sofie», i samme papirstil.
+- Forsiden viser tre store kort: «Andreas», «Sofie» og «Julie», i samme papirstil.
 - Valget lagres (`julekalender-2026:sist-profil`). Neste besøk går rett til den kalenderen.
 - Liten lenke øverst i kalenderen for å bytte profil.
 
@@ -311,9 +311,40 @@ Rolige, men litt tyngre øvelser for sen graviditet (kettlebell 8 kg på flere d
 | 23 | Støttet dyp knebøy, hold | 15 pust | Stol eller dørkarm | Hofteåpner. Hopp over hvis jordmor har frarådet dyp knebøy |
 | 24 | Julaftenrunde | 30 (10 reis-deg-fra-stol + 10 musling + 10 bekkenbunnsknip) | Stol | Rolig, og gjerne en kort tur ut etterpå |
 
+## 9b. Innhold: Julie
+
+Som Andreas, men på treningsstudio og uten kettlebell. Mer rumpe og lår (hip thrust, rumensk markløft, utfall, beinpress, abduktor, kabel-kickback) og mer løping og tur: bonus på 12 av lukene, en blanding av rolig løping, intervaller, bakkeløp og gåturer.
+
+| Dag | Øvelse | Antall | Utstyr | Nøkkelpunkt | Løping/tur (bonus) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Hip thrust med stang | 50 (5 × 10) | Stang på benk, pute på hofta | Skulderbladene mot benken, føttene i hoftebredde | – |
+| 2 | Goblet knebøy med manual | 40 (4 × 10) | Manual 10–14 kg | Hold manualen tett inntil brystet | 25 min rask gåtur, gjerne i motbakke |
+| 3 | Glute bridge med strikk | 60 (4 × 15) | Minibånd over knærne | Ligg på ryggen, føttene nær setet | – |
+| 4 | Bakoverutfall med manualer | 40 (20 per bein) | Manualer 6–10 kg | Stå rett med en manual i hver hånd | 20 min rolig løping |
+| 5 | Rumensk markløft | 50 (5 × 10) | Stang eller manualer | Lett bøy i knærne, stanga tett langs beina | – |
+| 6 | Beinpress | 60 (4 × 15) | Beinpressmaskin | Føttene i hoftebredde midt på platen | Intervall: 6 × 1 min raskt / 1 min gange |
+| 7 | Kabel-kickback | 40 (20 per bein) | Kabel med ankelstropp | Stå lent litt fram med hendene på apparatet | – |
+| 8 | Bulgarsk utfall | 40 (20 per bein) | Benk, evt. manualer | Bakre fot på benken, fremre fot godt foran | – |
+| 9 | Abduktormaskin | 60 (4 × 15) | Abduktormaskin | Sitt godt bak i setet, len deg litt fram for mer sete | 30 min gåtur på tredemølle med stigning |
+| 10 | Step-ups på benk | 60 (30 per bein) | Benk, evt. manualer | Hele foten opp på benken | – |
+| 11 | Sumo-knebøy med manual | 60 (4 × 15) | Manual 12–16 kg | Bred fotstilling, tærne litt ut | 5 km rolig løping |
+| 12 | Dead bug | 40 (20 per side) | – | Ligg på ryggen med armer rett opp og knær i 90° | – |
+| 13 | Gående utfall | 60 (30 per bein) | Manualer 6–10 kg | Ta lange steg framover | Intervall: 8 × 30 sek raskt / 1 min rolig |
+| 14 | Ettbeins hofteløft | 40 (20 per bein) | – | Skulderbladene mot benk eller gulv, ett bein i lufta | – |
+| 15 | Hip thrust med stang | 70 (7 × 10) | Stang på benk | Litt tyngre enn dag 1 | 35 min langtur i rolig tempo |
+| 16 | Hamstring curl | 50 (5 × 10) | Liggende eller sittende curl-maskin | Juster så kneet ligger på linje med aksen | – |
+| 17 | Kneløft i benken | 40 (4 × 10) | Kapteinsstol eller benk | Støtt deg stødig, ryggen mot puta | 20 min rolig løping |
+| 18 | Sideliggende beinløft | 60 (30 per bein) | Minibånd (valgfritt) | Ligg på siden med hofta stablet | – |
+| 19 | Kabel pull-through | 50 (5 × 10) | Kabel med tau | Stå med ryggen mot kabelen, tauet mellom beina | 8 × 30 sek bakkeløp, gå ned |
+| 20 | Frog pumps | 80 (4 × 20) | – | Ligg på ryggen med fotsålene mot hverandre, knærne ut | – |
+| 21 | Cossack squat | 40 (20 per side) | – | Bred fotstilling | 45 min tur i skog eller marka |
+| 22 | Knebøy-pulser | 100 (4 × 25) | – | Sitt ned i knebøy | – |
+| 23 | Sidelengs utfall | 60 (30 per side) | – | Bred fotstilling | 5 km rolig løping |
+| 24 | Julaftenkompleks | 96 (24 hip thrust + 24 goblet knebøy + 24 bakoverutfall + 24 glute bridge) | Stang og manual | Gjør runden i rekkefølge | Valgfritt: 24 min julaftenløp eller tur |
+
 ## 10. Akseptansekriterier og testing
 
-- [ ] `/andreas` og `/sofie` viser 24 luker med riktig innhold fra JSON.
+- [ ] `/andreas`, `/sofie` og `/julie` viser 24 luker med riktig innhold fra JSON.
 - [ ] Med `?dato=2026-12-05` kan luke 1–5 åpnes, 6–24 er låst og rister ved trykk.
 - [ ] Dagens luke har rød håndtegnet sirkel.
 - [ ] Åpningsanimasjonen kjører én gang per luke. Etter åpning står luka permanent åpen med synlig innhold og ÅPNET-stempel.

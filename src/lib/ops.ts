@@ -12,7 +12,7 @@ export type SyncState = {
   done: number[]
 }
 
-export const PROFILES = ['andreas', 'sofie'] as const
+export const PROFILES = ['andreas', 'sofie', 'julie'] as const
 
 const isDag = (v: unknown): v is number => Number.isInteger(v) && (v as number) >= 1 && (v as number) <= 24
 

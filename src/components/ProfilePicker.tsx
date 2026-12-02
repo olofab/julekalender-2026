@@ -37,6 +37,13 @@ export function ProfilePicker() {
             <span className="profile-card__desc">{'Rolige styrkeøvelser for 3.\u00a0trimester'}</span>
           </span>
         </Link>
+        <Link className="profile-card" to={`/julie${qs}`}>
+          <Icon name="skis" />
+          <span>
+            <span className="profile-card__name">Julie</span>
+            <span className="profile-card__desc">Treningsstudio med fokus på rumpe og lår, og mye løping og tur</span>
+          </span>
+        </Link>
       </nav>
     </main>
   )
